@@ -1,0 +1,9 @@
+name: PlayerSay
+version: '${version}'
+main: com.playersay.Main
+author: ddaodan
+api-version: '1.20'
+commands:
+  playersay:
+    description: Makes a player say a message.
+    usage: /<command> <player> <message>
